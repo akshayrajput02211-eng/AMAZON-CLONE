@@ -222,3 +222,89 @@ margin-top: 15px;
     font-weight: 1rem;
     
 }
+.foot-pannel2 {
+background-color: #222f3d;
+color:#dddddd;
+height: 300px;
+display: flex;
+justify-content: space-evenly;
+
+font-size: 0.85rem;
+
+
+}
+ul {margin-top: 30px;}
+
+ul a{display: block;
+    font-size: 0.85rem;
+    margin-top: 20px;
+
+
+
+}
+
+.foot-pannel3{ 
+    background-color: #222f3d;
+     border-top: 2px soild #3a4553 ;
+    height: 70px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+
+}
+ .foot-pannel3 .logo { background-image: url("amazon_logo.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height : 50px;
+    width : 100px;
+}
+
+.foot-pannel4{
+    background-color: #0f1111;
+    color: white;
+    height: 100px;
+   
+
+
+
+
+
+}
+    
+.pages{
+
+    font-size: 0.7rem;
+     text-align: center;
+     padding-top: 25px;
+
+}
+
+.copyright{ 
+    padding-right: 5px;
+    font-size: 0.7rem;
+    text-align: center;
+
+
+}
+
+.foot-pannel3{
+    background-color: #222f3d;
+    border-top: 2px solid #3a4553;
+    height: 70px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.foot-pannel3 .logo{
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 50px;
+    width: 100px;
+}
+
